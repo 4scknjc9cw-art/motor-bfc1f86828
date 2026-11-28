@@ -1,0 +1,8 @@
+# Antwort-Kopfzeilen für Cloudflare Pages (GitHub Pages liest diese Datei nicht, sie liegt dort nur herum).
+# Suchmaschinen bitten, die Seite nicht aufzunehmen (wie das meta-Feld in index.html).
+/*
+  X-Robots-Tag: noindex
+
+# Die 3D-Dateien sind groß; ein Tag im Zwischenspeicher des Browsers erspart sie beim zweiten Besuch.
+/modelle/*
+  Cache-Control: public, max-age=86400
